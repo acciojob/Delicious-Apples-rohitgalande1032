@@ -1,68 +1,191 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
-	<meta charset="utf-8">
-	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-	<title></title>
-	<meta name="description" content="">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
-	<link rel="stylesheet" href="/styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grocery Store Web-Page</title>
+    <style>
+        body{
+            background-color: lightgreen;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            
+        }
+
+        .main{
+            width: 500px;
+            height: 500px;
+            background-color: white;
+            margin-left: 500px;
+            margin-top: 100px; 
+            border-radius: 1%;
+            box-shadow:
+            0 2px 6px rgba(15, 23, 42, 0.08),
+            0 12px 28px -6px rgba(15, 23, 42, 0.16);
+        }
+
+        .photo-main{
+            background-color: #ADFF2F;
+            width: 300px;
+            height: 400px;
+            margin-top: 30px;
+            box-shadow:
+            0 2px 6px rgba(15, 23, 42, 0.08),
+            0 12px 28px -6px rgba(15, 23, 42, 0.16);
+            position: relative;
+            right: 50px;
+            border-radius: 1%;
+        }
+
+        .photo-main>img{
+            position: relative;
+            filter: drop-shadow(4px 6px 8px rgba(0, 0, 0, 0.4));
+            width: 500px;
+            right: 120px;
+            display: inline;
+        }
+
+        .varieties{
+            background-color: white;
+            width: 300px;
+            height: 90px;
+            border-radius: 1%;
+            display: flex;
+            justify-content: space-evenly;
+        }
+
+        .var{
+            border: 1px solid lightgrey;
+            border-radius: 5%;
+            box-shadow:
+            0 2px 6px rgba(15, 23, 42, 0.08),
+            0 12px 28px -6px rgba(15, 23, 42, 0.16);
+            margin-top: 10px;
+        }
+
+        h3, h4{
+            margin-bottom: 0;
+            margin-left: 270px;
+            position: absolute;
+            top: 39%;
+            font-family: Arial, Helvetica, sans-serif;
+
+        }
+
+        #del{
+            top: 20%;
+            color: darkslategrey;
+        }
+
+        #code{
+            top: 23%;
+            color: lightgray;
+        }
+
+        #cost{
+            color: red;
+            margin-bottom: 0;
+            margin-left: 270px;
+            position: absolute;
+            top: 20%;
+            font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-size: 70px;
+        }
+
+        h4{
+            color: gainsboro;
+            font-size: larger;
+            top: 37%;
+            margin-left: 260px;
+        }
+
+        .varr-wrap{
+            position:absolute;
+            top: 45%;
+            margin-left: 260px;
+            display: flex;
+            gap: 10px;
+        }
+
+        .varr{
+            width: 50px;
+        }
+
+        #varr1{
+            border: 1px solid grey;
+            border-radius: 5%;
+        }
+
+        #benefits{
+            top: 50%;
+        }
+
+        ul{
+            position: absolute;
+            top: 56%;
+            margin-left: 240px;
+            font-size: x-small;
+            font-family: Arial, Helvetica, sans-serif;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        button{
+            background-color: red;
+            color: white;
+            border-radius: 7%;
+            border: 0;
+            width: 150px;
+            height: 50px;
+            border-color: white;
+            position: absolute;
+            margin-left: 270px;
+            top: 68%;
+            box-shadow: 0 6px 14px rgba(0, 0, 0, 0.3);
+            cursor: pointer;
+        }
+
+        
+    </style>
 </head>
-
 <body>
-	<section class="product">
-		<div class="product__photo">
-			<div class="photo-container">
-				<div class="photo-main">
-					<div class="controls">
-						<i class="fa fa-share-alt"></i>
-						<i class="fa fa-heart-o"></i>
-					</div>
-					<img src="https://res.cloudinary.com/john-mantas/image/upload/v1537291846/codepen/delicious-apples/green-apple-with-slice.png"
-						alt="green apple slice">
-				</div>
-				<div class="photo-album">
-					<ul>
-						<li><img src="https://res.cloudinary.com/john-mantas/image/upload/v1537302064/codepen/delicious-apples/green-apple2.png"
-								alt="green apple"></li>
-						<li><img src="https://res.cloudinary.com/john-mantas/image/upload/v1537303532/codepen/delicious-apples/half-apple.png"
-								alt="half apple"></li>
-						<li><img src="https://res.cloudinary.com/john-mantas/image/upload/v1537303160/codepen/delicious-apples/green-apple-flipped.png"
-								alt="green apple"></li>
-						<li><img src="https://res.cloudinary.com/john-mantas/image/upload/v1537303708/codepen/delicious-apples/apple-top.png"
-								alt="apple top"></li>
-					</ul>
-				</div>
-			</div>
-		</div>
-		<div class="product__info">
-			<div class="title">
-				<h1>Delicious Apples</h1>
-				<span>CODE: 45999</span>
-			</div>
-			<div class="price">
-				R$ <span>7.93</span>
-			</div>
-			<div class="variant">
-				<h3>SELECT A COLOR</h3>
-				<ul>
-					<li><img src="https://res.cloudinary.com/john-mantas/image/upload/v1537302064/codepen/delicious-apples/green-apple2.png"
-							alt="green apple"></li>
-					<li><img src="https://res.cloudinary.com/john-mantas/image/upload/v1537302752/codepen/delicious-apples/yellow-apple.png"
-							alt="yellow apple"></li>
-					<li><img src="https://res.cloudinary.com/john-mantas/image/upload/v1537302427/codepen/delicious-apples/orange-apple.png"
-							alt="orange apple"></li>
-					<li><img src="https://res.cloudinary.com/john-mantas/image/upload/v1537302285/codepen/delicious-apples/red-apple.png"
-							alt="red apple"></li>
-				</ul>
-			</div>
-			<div class="description">
-				
-			</div>
-		</div>
-	</section>
-</body>
+    <div class="main">
+    
+        <h3 id="del"><b>Delicious Apples</b></h3>
+        <h3 id="code">CODE: 45999</h3>
+        <p id="cost">R$ 7.93 </p>
+        <h4><b>SELECT A COLOR</b></h4>
 
+        <div class="varr-wrap">
+        <img class="varr" id="varr1" src="https://res.cloudinary.com/john-mantas/image/upload/v1537302064/codepen/delicious-apples/green-apple2.png" alt="">
+        <img class="varr" src="https://res.cloudinary.com/john-mantas/image/upload/v1537302752/codepen/delicious-apples/yellow-apple.png" alt="">
+        <img class="varr" src="https://res.cloudinary.com/john-mantas/image/upload/v1537302427/codepen/delicious-apples/orange-apple.png" alt="">
+        <img class="varr" src="https://res.cloudinary.com/john-mantas/image/upload/v1537302285/codepen/delicious-apples/red-apple.png" alt="">
+        </div>
+
+        <h4 id="benefits"><b>BENEFITS</b></h4>
+        <p><ul>
+            <li>Apples are nutritious</li>
+            <li>Apples are good for weight loss</li>
+            <li>Apples are good for bones</li>
+            <li>They are linked to a lowest risk of diabetes</li> 
+        </ul></p>
+
+        <button><b>ADD TO CART</b></button>
+
+        <div class="photo-main">
+            
+            <img src="../css exercises/images/green-apple-1920x1200.png" alt="green apply">
+
+            <div class="varieties">
+                <img class="var" src="https://res.cloudinary.com/john-mantas/image/upload/v1537302064/codepen/delicious-apples/green-apple2.png" alt="green-variety" style="width: 60px;" height="60px">
+                <img src="https://res.cloudinary.com/john-mantas/image/upload/v1537302752/codepen/delicious-apples/yellow-apple.png" alt="yellow-variety" class="var" style="width: 60px;" height="60px">
+                <img src="https://res.cloudinary.com/john-mantas/image/upload/v1537302427/codepen/delicious-apples/orange-apple.png" alt="orange-variety" class="var" style="width: 60px;" height="60px">
+                <img src="https://res.cloudinary.com/john-mantas/image/upload/v1537302285/codepen/delicious-apples/red-apple.png" alt="red-variety" class="var" style="width: 60px;" height="60px">
+            </div>
+        </div>
+    </div>
+</body>
 </html>
